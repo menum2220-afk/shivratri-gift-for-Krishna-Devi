@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahashivratri Wishes - Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #050505;
+            --shiv-orange: #ff4d00;
+            --gold-glow: #ffd700;
+            --glass: rgba(255, 255, 255, 0.03);
+            --border-color: rgba(255, 77, 0, 0.4);
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        /* Ambient Light Background */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 20%, rgba(255, 77, 0, 0.15), transparent 50%);
+            z-index: -1;
+        }
+        .main-card {
+            width: 85%;
+            max-width: 600px;
+            background: var(--glass);
+            backdrop-filter: blur(20px);
+            margin-top: 80px;
+            padding: 40px 30px;
+            border-radius: 30px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.8), inset 0 0 20px var(--border-color);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .name-tag {
+            font-family: 'Cinzel', serif;
+            color: var(--gold-glow);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        .wishes-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #f0f0f0;
+            font-weight: 300;
+            margin-bottom: 30px;
+        }
+        .highlight {
+            color: var(--shiv-orange);
+            font-weight: 600;
+            text-shadow: 0 0 8px rgba(255, 77, 0, 0.4);
+        }
+        .slogan {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            display: block;
+            margin-top: 20px;
+            background: linear-gradient(to bottom, #ff4d00, #ff8c00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255, 77, 0, 0.5));
+        }
+        /* FIXED FLOATING REPLY BUTTON */
+        .reply-container {
+            position: fixed;
+            bottom: 40px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            z-index: 999;
+        }
+        .btn-reply {
+            background: linear-gradient(135deg, #ff4d00, #ff8c00);
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 100px;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(255, 77, 0, 0.5);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        .btn-reply:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 77, 0, 0.7);
+            background: linear-gradient(135deg, #ff8c00, #ff4d00);
+        }
+        /* Subtle Border Glow Animation */
+        .main-card::after {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            border-radius: 30px;
+            background: linear-gradient(45deg, var(--shiv-orange), transparent, var(--gold-glow));
+            z-index: -1;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-card">
+        <div class="name-tag">Hii Krishna Devi</div>
+        
+        <p class="wishes-text">
+            Apko Meri Taraf Se <span class="highlight">Mahashivratri</span> ke dher saari Shuvkamanaye. 
+            Me Bhagwan se prathana karunga ki aap aur apke paribar hamesha khush rahe.
+        </p>
+        <span class="slogan">HAR HAR MAHADEV</span>
+    </div>
+    <div class="reply-container">
+        <button class="btn-reply">
+            REPLY MESSAGE
+        </button>
+    </div>
+</body>
+</html>
